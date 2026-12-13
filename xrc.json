@@ -1,25 +1,25 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.2.0/xrc_0.2.0_windows_amd64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.0/xrc_0.3.0_windows_amd64.zip",
             "bin": [
                 "xrc.exe"
             ],
-            "hash": "1253438c648b2e259ca3368d1770e330bac752f2b12c715f3771348ff7eb3cbe"
+            "hash": "03b46149fbf7226e6f8281850d5bbcd544bc3400fbcd85cae5a9e1f8420d5626"
         },
         "arm64": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.2.0/xrc_0.2.0_windows_arm64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.0/xrc_0.3.0_windows_arm64.zip",
             "bin": [
                 "xrc.exe"
             ],
-            "hash": "15241bf0735025e2937386801d6b75341f3a923fe8102abbf7fdc112559c37d6"
+            "hash": "43058e18b247beffa40837995cc1e4b59add5fe2cbfcaabe2e0b6145e03e5537"
         }
     },
     "homepage": "https://github.com/xtoolsio/xTools",
     "license": "Proprietary",
-    "description": "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Version 0.x, not cleared for customer data",
+    "description": "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Beta, security review still open",
     "post_install": [
-        "Write-Host 'xrc is version 0.x, published before the independent security review: not cleared for customer data. Use it on lab machines only.'"
+        "Write-Host 'xrc: Beta, security review still open. xRemoteControl/docs/beta.md lists the findings not yet fixed and how to report a problem.'"
     ]
 }
