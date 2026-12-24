@@ -1,19 +1,19 @@
 {
-    "version": "0.3.14",
+    "version": "0.3.15",
     "architecture": {
         "64bit": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.14/xrc_0.3.14_windows_amd64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.15/xrc_0.3.15_windows_amd64.zip",
             "bin": [
                 "xrc.exe"
             ],
-            "hash": "436e69eb60b128eb24e2bba8d30993a7f730dbde472d3952502693df406a1808"
+            "hash": "375c5c7b04faf475d9bc158f9c41731dee729cde396e0c0f965bd07b40aa3e9c"
         },
         "arm64": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.14/xrc_0.3.14_windows_arm64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v0.3.15/xrc_0.3.15_windows_arm64.zip",
             "bin": [
                 "xrc.exe"
             ],
-            "hash": "5fc740707bca34520ef769cfd0df34beab3d6682664fc1f66cc86a9d4da14a29"
+            "hash": "2e155adb5b542b918be87689aa2dc9e28c321ddf00394a3702fac66d4d8f06fd"
         }
     },
     "homepage": "https://github.com/xtoolsio/xTools",
