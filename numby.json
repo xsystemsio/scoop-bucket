@@ -1,19 +1,19 @@
 {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "architecture": {
         "64bit": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v0.2.3/numby_0.2.3_windows_amd64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v0.2.4/numby_0.2.4_windows_amd64.zip",
             "bin": [
                 "numby.exe"
             ],
-            "hash": "33ea283a90e10764c83aa3073cd7b215005ee1972b26682c4dfa4241f3ebaaf0"
+            "hash": "d04b35089c634294dacb5bac1eac151923cd8b0d05034c794a850967d4531ccd"
         },
         "arm64": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v0.2.3/numby_0.2.3_windows_arm64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v0.2.4/numby_0.2.4_windows_arm64.zip",
             "bin": [
                 "numby.exe"
             ],
-            "hash": "50ef666e16f59f23130f44045deded17f1db0af8058078f873719e0b45c22a90"
+            "hash": "6667dcf0312e5850a9fb551ba0ce6527ec679415e9e411363f86a85a241c1cbc"
         }
     },
     "homepage": "https://numby.ca",
