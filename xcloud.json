@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.0/xcloud_0.1.0_windows_amd64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.1/xcloud_0.1.1_windows_amd64.zip",
             "bin": [
                 "xcloud.exe"
             ],
-            "hash": "5bf1bbd4e2610ffb83cf20fd18da0f94bd71775791df420c489aecfcaaf045f5"
+            "hash": "78290c8f919fbec2b82debd76c08c57bb62c8b847432b2c1e5aa4e8ed683fa71"
         },
         "arm64": {
-            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.0/xcloud_0.1.0_windows_arm64.zip",
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.1/xcloud_0.1.1_windows_arm64.zip",
             "bin": [
                 "xcloud.exe"
             ],
-            "hash": "9aec063463a66f899729db3b48111c146ec0fce49a69c6e05ce33329f9e88dc5"
+            "hash": "b6b7d1022af261376e1ac63a0be6f02d2a88aaf5ecccacdc105faadd90e4cba2"
         }
     },
     "homepage": "https://github.com/xsystemsio/scoop-bucket",
