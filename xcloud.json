@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.0/xcloud_0.1.0_windows_amd64.zip",
+            "bin": [
+                "xcloud.exe"
+            ],
+            "hash": "5bf1bbd4e2610ffb83cf20fd18da0f94bd71775791df420c489aecfcaaf045f5"
+        },
+        "arm64": {
+            "url": "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v0.1.0/xcloud_0.1.0_windows_arm64.zip",
+            "bin": [
+                "xcloud.exe"
+            ],
+            "hash": "9aec063463a66f899729db3b48111c146ec0fce49a69c6e05ce33329f9e88dc5"
+        }
+    },
+    "homepage": "https://github.com/xsystemsio/scoop-bucket",
+    "license": "Proprietary",
+    "description": "xcloud - make and manage VMs on xCloud, for people and for AI agents"
+}
